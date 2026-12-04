@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#2C241B"/>
+  <rect x="34" y="34" width="444" height="444" rx="88" fill="none" stroke="#D4AF37" stroke-width="10" stroke-opacity="0.85"/>
+  <rect x="52" y="52" width="408" height="408" rx="74" fill="none" stroke="#EADFD0" stroke-width="3" stroke-opacity="0.3"/>
+  <text x="256" y="275" text-anchor="middle" font-family="Georgia, serif" font-size="172" font-weight="700" letter-spacing="8" fill="#FAF9F6">ND</text>
+  <text x="256" y="355" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="46" letter-spacing="4" fill="#D4AF37">by Diva</text>
+</svg>
