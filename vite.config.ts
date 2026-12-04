@@ -14,7 +14,7 @@ export default defineConfig(({ mode }) => {
     env.VITE_SUPABASE_ANON_KEY || env.SUPABASE_ANON_KEY || DEFAULT_SUPABASE_KEY;
 
   return {
-    base: './',
+    base: '.'/nails-by-diva/',
     server: {
       port: 3000,
       host: '0.0.0.0',
